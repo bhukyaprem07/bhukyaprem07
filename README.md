@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1035,100:0d1117&height=280&section=header&text=Hello%20👋%20I'm%20Abhinai%20Reddy&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20Enthusiast%20%7C%20CSE%20Student&descAlignY=55&descSize=17&descColor=A78BFA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1035,100:0d1117&height=280&section=header&text=Hello%20👋%20I'm%20Prem%20Bhukya&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20Enthusiast%20%7C%20CSE%20Student&descAlignY=55&descSize=17&descColor=A78BFA" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
